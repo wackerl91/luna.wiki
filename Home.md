@@ -4,10 +4,15 @@ Programs:
 [[images/screenshot000.png]]
 
 Main Menu:
-[[images/screenshot001.png]]
+[[images/screenshot013.png]]
+[[images/screenshot019.png]]
+[[images/screenshot020.png]]
 
 Settings:
-[[images/screenshot002.png]]
+[[images/screenshot014.png]]
+
+Controller Configuration:
+[[images/screenshot015.png]]
 
 Game Subview:
 [[images/screenshot003.png]]
