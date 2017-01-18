@@ -67,7 +67,7 @@ sudo /home/osmc/xbox_moonlight.sh &
 #!/bin/sh
 
 sudo pkill xboxdrv
-sudo /home/osmc/xbox_kodi.sh
+sudo /home/osmc/xbox_kodi.sh &
 ```
 - make all files executable: `chmod +x xbox_kodi.sh xbox_moonlight.sh luna_pre.sh luna_post.sh`
 - inside Luna's settings in the "Init Scripts" tab, select the respective paths (luna_pre.sh as Pre Script, luna_post.sh as Post Script)
