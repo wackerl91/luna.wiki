@@ -114,4 +114,5 @@ Configuration 1.0//EN"
 </busconfig>
 ```
 (this needs to be done as DBus access to the system bus - which xboxdrv uses by default if run as root - is limited, so we need rules to allow access for the driver itself and any method calls we want to send to it using this bus.)
+- inside Luna's settings in the "Init Scripts" tab, select the respective paths (luna_pre.sh as Pre Script, luna_post.sh as Post Script)
 - either reboot your Pi or shut down any running instance of xboxdrv using `sudo pkill xboxdrv` and launch it again using `sudo /etc/rc.local`
